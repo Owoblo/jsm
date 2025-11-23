@@ -21,10 +21,15 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#shop">Shop</a></li>
                 <li><a href="#contact" class="btn-nav">Get a Quote</a></li>
             </ul>
             <div class="menu-toggle">
                 <i class="fas fa-bars"></i>
+            </div>
+            <div class="cart-icon" style="margin-left: 20px; cursor: pointer; position: relative;">
+                <i class="fas fa-shopping-cart" style="color: var(--primary-color); font-size: 1.2rem;"></i>
+                <span id="cart-count" style="position: absolute; top: -10px; right: -10px; background: var(--secondary-color); color: white; border-radius: 50%; padding: 2px 6px; font-size: 0.8rem;">0</span>
             </div>
         </div>
     </nav>
@@ -162,6 +167,189 @@
         </div>
     </section>
 
+    <!-- Shop Section -->
+    <section id="shop" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>JSM Supply Store</h2>
+                <div class="line"></div>
+                <p>Professional-grade tools and materials for your renovation projects.</p>
+            </div>
+            
+            <!-- Shop Categories (Mockup) -->
+            <div class="shop-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Tools</button>
+                <button class="filter-btn">Safety Gear</button>
+                <button class="filter-btn">Materials</button>
+            </div>
+
+            <div class="shop-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-hard-hat"></i>
+                        <span class="badge">Best Seller</span>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Safety Gear</div>
+                        <h4>Pro-Grade Safety Helmet</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="price">$45.00</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-screwdriver"></i>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Tools</div>
+                        <h4>Cordless Impact Drill</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p class="price">$129.99</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-vest"></i>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Safety Gear</div>
+                        <h4>High-Vis Safety Vest</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="price">$25.00</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Materials</div>
+                        <h4>Premium Paint Roller Set</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="price">$34.50</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Tools</div>
+                        <h4>25ft Measuring Tape</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p class="price">$18.99</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-mitten"></i>
+                        <span class="badge sale">Sale</span>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Safety Gear</div>
+                        <h4>Leather Work Gloves</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="price"><span class="old-price">$20.00</span> $15.50</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Tools</div>
+                        <h4>Self-Leveling Laser</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="price">$65.00</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-cat">Tools</div>
+                        <h4>Heavy Duty Claw Hammer</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="price">$22.00</p>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Call to Action -->
     <section class="cta-section">
         <div class="container">
@@ -254,6 +442,31 @@
 
         menuToggle.addEventListener('click', () => {
             navLinks.classList.toggle('active');
+        });
+
+        // Simple Cart Logic
+        let cartCount = 0;
+        const cartCountElement = document.getElementById('cart-count');
+        const cartIcon = document.querySelector('.cart-icon');
+
+        function addToCart() {
+            cartCount++;
+            cartCountElement.textContent = cartCount;
+            cartCountElement.style.transform = 'scale(1.2)';
+            setTimeout(() => {
+                cartCountElement.style.transform = 'scale(1)';
+            }, 200);
+            
+            // Optional: Simple alert
+            // alert('Item added to cart!');
+        }
+        
+        cartIcon.addEventListener('click', () => {
+            if(cartCount > 0) {
+                alert(`You have ${cartCount} items in your cart. Checkout coming soon!`);
+            } else {
+                alert('Your cart is empty.');
+            }
         });
     </script>
 </body>
